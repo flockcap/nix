@@ -5,8 +5,8 @@
     "version": "0.3.11"
   },
   "x86_64-linux": {
-    "sha256": "5a9d83ed446734f2d0b004d7b983d7af5875d5878e51bcb98105637e30e75331",
-    "url": "https://dl.flock.holdings/voliere/0.3.10/voliere-0.3.10-linux-x86_64.appimage",
-    "version": "0.3.10"
+    "sha256": "8f41b71348872cb3b90c84be28b871341bd33bb5b9f3646aa1f32225f3713395",
+    "url": "https://dl.flock.holdings/voliere/0.3.12/voliere-0.3.12-linux-x86_64.appimage",
+    "version": "0.3.12"
   }
 }
