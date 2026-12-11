@@ -44,15 +44,14 @@ nix profile upgrade --all     # for `nix profile install`
 
 The apps inside Volière still update on their own.
 
-## Moving the pin (maintainers)
+## How the pin moves
 
-After a Volière release is live:
+Nobody has to do anything. Every hour a workflow here (`.github/workflows/update.yml`) reads Flock's
+public download list, and when a version changed it checks each download against its hash and
+commits the new `pkgs/voliere/pins.json`. Flock's by-hand release script pushes the same change right
+after it uploads. Platforms are published separately, so the two systems can be one release apart.
 
-```bash
-./update.sh
-git commit -am "voliere: $(jq -r '[.[].version] | unique | join(", ")' pkgs/voliere/pins.json)"
-git push
-```
+To move it now: run the `update` workflow from the Actions tab, or `./update.sh`, then commit and push.
 
-`update.sh` reads the public download list and rewrites `pkgs/voliere/pins.json`. Platforms are
-published separately, so the two systems can be one release apart.
+GitHub switches a scheduled workflow off after 60 days without a commit in the repo. If the pin
+stops moving, turn the workflow back on in the Actions tab.
