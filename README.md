@@ -48,8 +48,8 @@ The apps inside Volière still update on their own.
 
 Nobody has to do anything. Every hour a workflow here (`.github/workflows/update.yml`) reads Flock's
 public download list, and when a version changed it checks each download against its hash and
-commits the new `pkgs/voliere/pins.json`. Flock's by-hand release script pushes the same change right
-after it uploads. Platforms are published separately, so the two systems can be one release apart.
+commits the new `pkgs/voliere/pins.json`. Flock's by-hand release script starts the same workflow
+right after it uploads. Platforms are published separately, so the two systems can be one release apart.
 
 To move it now: run the `update` workflow from the Actions tab, or `./update.sh`, then commit and push.
 
