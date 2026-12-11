@@ -1,8 +1,8 @@
 {
   "aarch64-linux": {
-    "sha256": "1e2ed13c1680495dbbf22a3398e7f8709835da5896faa6870acb21704312d5bd",
-    "url": "https://dl.flock.holdings/voliere/0.3.11/voliere-0.3.11-linux-aarch64.appimage",
-    "version": "0.3.11"
+    "sha256": "43c9f8448209700d20dd148f29f006dca8cb4678a8cc408faa35bd8e39f601eb",
+    "url": "https://dl.flock.holdings/voliere/0.3.13/voliere-0.3.13-linux-aarch64.appimage",
+    "version": "0.3.13"
   },
   "x86_64-linux": {
     "sha256": "8f41b71348872cb3b90c84be28b871341bd33bb5b9f3646aa1f32225f3713395",
